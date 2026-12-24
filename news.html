@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru" data-view="news">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новости · AJAX</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js?v=2"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap top">
+    <a class="brand" href="index.html">Поиск и новости <span>AJAX · РАБОТА № 6</span></a>
+    <nav aria-label="Страницы лабораторной">
+      <a href="index.html">Поиск</a>
+      <a href="news.html" aria-current="page">Новости</a>
+    </nav>
+  </div></header>
+  <main class="wrap main">
+    <header class="intro">
+      <h1>Новости</h1>
+      <p>Ищите по заголовкам и тексту. На странице — до пяти новостей.</p>
+    </header>
+    <form class="search" role="search">
+      <label class="sr-only" for="query">Текст новости</label>
+      <input type="search" id="query" name="q" maxlength="100" placeholder="Например, выставка" autocomplete="off">
+      <button>Найти <span aria-hidden="true">→</span></button>
+    </form>
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head"><h2 id="results-title">Лента</h2><span id="status" role="status"></span></div>
+      <div id="items" class="articles"></div>
+      <nav class="pagination" id="pagination" aria-label="Страницы новостей" hidden></nav>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <div class="dialog-head"><h2 id="detail-title">Новость</h2><form method="dialog"><button class="secondary close" aria-label="Закрыть">×</button></form></div>
+      <p id="detail-status" role="status"></p><p id="detail-body"></p>
+      <section id="detail-extension" hidden><h3>Учебное дополнение</h3><p id="detail-extra"></p></section>
+    </dialog>
+    <footer class="author">
+      <div class="author-mark" aria-hidden="true">ЮБ</div>
+      <div><span class="eyebrow">АВТОР РАБОТЫ</span><strong>Юлия Бааджи</strong><p>Студентка 3 курса</p></div>
+      <span class="author-note">Учебный проект · AJAX</span>
+    </footer>
+  </main>
+</body>
+</html>
+

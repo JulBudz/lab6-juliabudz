@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru" data-view="nickname">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск по именам · AJAX</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js?v=2"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap top">
+    <a class="brand" href="index.html">Поиск и новости <span>AJAX · РАБОТА № 6</span></a>
+    <nav aria-label="Страницы лабораторной">
+      <a href="index.html" aria-current="page">Поиск</a>
+      <a href="news.html">Новости</a>
+    </nav>
+  </div></header>
+  <main class="wrap main">
+    <header class="intro">
+      <h1>Поиск по именам</h1>
+      <p>Введите имя или его часть. Результаты загружаются по 10.</p>
+    </header>
+    <form class="search" role="search">
+      <label class="sr-only" for="query">Имя для поиска</label>
+      <input type="search" id="query" name="q" maxlength="100" placeholder="Например, Alex" autocomplete="off">
+      <button>Найти <span aria-hidden="true">→</span></button>
+    </form>
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head"><h2 id="results-title">Результаты</h2><span id="status" role="status"></span></div>
+      <ol id="items" class="names"></ol>
+      <button class="secondary more" id="more" type="button" hidden>Загрузить ещё</button>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    
+    <footer class="author">
+      <div class="author-mark" aria-hidden="true">ЮБ</div>
+      <div><span class="eyebrow">АВТОР РАБОТЫ</span><strong>Юлия Бааджи</strong><p>Студентка 3 курса</p></div>
+      <span class="author-note">Учебный проект · AJAX</span>
+    </footer>
+  </main>
+</body>
+</html>
+
